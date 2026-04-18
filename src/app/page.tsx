@@ -52,9 +52,9 @@ export default function LandingPage() {
         { text: "Voir le menu", href: "#menu" },
       ]}
       mediaItems={[
-        { imageSrc: "http://img.b2bpic.net/free-photo/high-angle-delicious-corn-dogs-sauce_23-2149455105.jpg", imageAlt: "Chawarma savoureux" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/fried-chicken-breast-with-vegetables-table_140725-9654.jpg", imageAlt: "Menu 1" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/fried-doner-lavash-with-french-fries_140725-4671.jpg", imageAlt: "Menu 2" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/high-angle-delicious-corn-dogs-sauce_23-2149455105.jpg?_wi=1", imageAlt: "Chawarma savoureux" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/fried-chicken-breast-with-vegetables-table_140725-9654.jpg?_wi=1", imageAlt: "Menu 1" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/fried-doner-lavash-with-french-fries_140725-4671.jpg?_wi=1", imageAlt: "Menu 2" },
         { imageSrc: "http://img.b2bpic.net/free-photo/side-view-chicken-roll-fried-chicken-fillet-with-tomato-cucumber-lettuce-pita_141793-4846.jpg", imageAlt: "Menu 3" },
         { imageSrc: "http://img.b2bpic.net/free-photo/healthy-salad-delicious-meat_23-2147717002.jpg", imageAlt: "Menu 4" },
       ]}
@@ -99,9 +99,9 @@ export default function LandingPage() {
       useInvertedBackground={true}
       features={[
         { title: "Repas sur place", description: "Dans un cadre chaleureux et convivial.", buttonIcon: Store, imageSrc: "http://img.b2bpic.net/free-photo/chat-messages-right-side-white-background_187299-40138.jpg" },
-        { title: "Drive rapide", description: "Commandez et récupérez votre repas.", buttonIcon: Car, imageSrc: "http://img.b2bpic.net/free-photo/high-angle-delicious-corn-dogs-sauce_23-2149455105.jpg" },
-        { title: "Livraison sans contact", description: "Livraison sécurisée jusqu'à chez vous.", buttonIcon: Bike, imageSrc: "http://img.b2bpic.net/free-photo/fried-chicken-breast-with-vegetables-table_140725-9654.jpg" },
-        { title: "Commande en ligne", description: "Simple et rapide via notre site.", buttonIcon: Smartphone, imageSrc: "http://img.b2bpic.net/free-photo/fried-doner-lavash-with-french-fries_140725-4671.jpg" },
+        { title: "Drive rapide", description: "Commandez et récupérez votre repas.", buttonIcon: Car, imageSrc: "http://img.b2bpic.net/free-photo/high-angle-delicious-corn-dogs-sauce_23-2149455105.jpg?_wi=2" },
+        { title: "Livraison sans contact", description: "Livraison sécurisée jusqu'à chez vous.", buttonIcon: Bike, imageSrc: "http://img.b2bpic.net/free-photo/fried-chicken-breast-with-vegetables-table_140725-9654.jpg?_wi=2" },
+        { title: "Commande en ligne", description: "Simple et rapide via notre site.", buttonIcon: Smartphone, imageSrc: "http://img.b2bpic.net/free-photo/fried-doner-lavash-with-french-fries_140725-4671.jpg?_wi=2" },
       ]}
       title="Nos Services"
       description="Profitez de notre cuisine où que vous soyez."

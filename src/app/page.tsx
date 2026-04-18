@@ -69,8 +69,8 @@ export default function LandingPage() {
       gridVariant="two-columns-alternating-heights"
       useInvertedBackground={true}
       products={[
-        { id: "p1", name: "Chicka Chawarma Poulet", price: "25 MAD", imageSrc: "http://img.b2bpic.net/free-photo/side-view-chicken-doner-wrapped-lavash-lettuce-wooden-table_140725-11887.jpg" },
-        { id: "p2", name: "Plat Chawarma", price: "45 MAD", imageSrc: "http://img.b2bpic.net/free-photo/fried-chicken-with-frech-fries-vegetables_140725-9658.jpg" },
+        { id: "p1", name: "Chicka Chawarma Poulet", price: "25 MAD", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CX2aWSuS4OFEzxUjGorxKFkP9Q/uploaded-1776518591803-zb8jivxj.png" },
+        { id: "p2", name: "Plat Chawarma", price: "45 MAD", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CX2aWSuS4OFEzxUjGorxKFkP9Q/uploaded-1776518626263-m2ckh0r3.png" },
         { id: "p3", name: "Plat 3ish Chawarma", price: "35 MAD", imageSrc: "http://img.b2bpic.net/free-photo/buritto-with-meat-table_140725-4493.jpg" },
         { id: "p4", name: "Menu Duo Poulet", price: "50 MAD", imageSrc: "http://img.b2bpic.net/free-photo/roasted-chicken-legs-chicken-wings-red-plate-with-tomatoes-lemon-slice-blue-table_23-2148029706.jpg" },
         { id: "p5", name: "Sandwich Poulet", price: "20 MAD", imageSrc: "http://img.b2bpic.net/free-photo/close-up-arrangement-with-delicious-mexican-food_23-2148329074.jpg" },
